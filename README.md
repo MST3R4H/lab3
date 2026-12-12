@@ -1,9 +1,5 @@
 # Simple Cars Detector – sprawozdanie
 
-**Temat:** Automatyczne wykrywanie pojazdów na ortofotomapie z wykorzystaniem modelu YOLO  
-**Imię i nazwisko:** ………………………………  
-**Data:** ………………………………
-
 ## 1. Cel ćwiczenia
 
 Celem ćwiczenia było stworzenie aplikacji internetowej umożliwiającej automatyczne wykrywanie pojazdów na zdjęciach lotniczych i ortofotomapach. Aplikacja wykorzystuje język Python, framework Streamlit oraz model YOLO11n-obb. Zadanie obejmowało wczytywanie danych przestrzennych, wykrywanie pojazdów, wyświetlanie wyników na interaktywnym obrazie oraz odczytywanie współrzędnych wykrytych obiektów.
